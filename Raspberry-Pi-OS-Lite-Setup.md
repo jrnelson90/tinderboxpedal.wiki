@@ -43,6 +43,10 @@ $ sudo raspi-config
 ```
 * The `raspi-config` screen will appear – navigate using the arrow keys and tab)
 * Select `Interfacing Options` –> `I2C` -> `Enable I2C`
+
+![](https://cdn-learn.adafruit.com/assets/assets/000/045/258/medium800/learn_raspberry_pi_interfacing.png)
+![](https://cdn-learn.adafruit.com/assets/assets/000/022/832/medium800/learn_raspberry_pi_i2c.png?)
+![](https://cdn-learn.adafruit.com/assets/assets/000/022/834/medium800/learn_raspberry_pi_wouldyoukindly.png)
 * Exit the `raspi-config` screen (`Esc`)
  
 **7.**	Power off the Pi and wire up the controls and screen, or if you've already done this, restart and skip to step 9
