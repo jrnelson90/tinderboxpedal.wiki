@@ -1,7 +1,7 @@
 # Raspberry Pi OS Lite Setup
 ### By Mark Duffill and Justin Nelson
 
-**1.** Flash the latest Raspberry Pi OS 32-bit Lite image on to an SD card for the Pi Zero W (or other BT capable Pi) (https://www.raspberrypi.org/documentation/installation/installing-images/README.md).
+**1.** Flash the latest Raspberry Pi OS 32-bit Lite image on to an SD card for the Pi Zero W (or other BT capable Pi) (https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 
 **2.** Setup Wifi and SSH (https://desertbot.io/blog/headless-raspberry-pi-4-ssh-wifi-setup)
 
@@ -55,7 +55,7 @@ $ sudo poweroff
 $ sudo reboot
 ```
 
-**8.**	(Connect the wiring as per the schematic on the page then apply power to the Pi) 
+**8.** Connect the wiring as per the schematic, customizing for your button GPIO/layout if you wish via `nano tinderbox.py` in the same way we did above:
 ![](https://github.com/jrnelson90/tinderboxpedal/blob/master/src/tinderbox_hat.png)
 
 * Now power on, login, and test that our screen is appearing properly:
