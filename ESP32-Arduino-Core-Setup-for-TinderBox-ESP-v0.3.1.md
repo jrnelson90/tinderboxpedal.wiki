@@ -1,3 +1,5 @@
+**Please check your specific ESP32 dev board pinouts if attempting to use this version.**
+
 1. Install the latest version of Arduino IDE (at this writing 1.8.13) from https://www.arduino.cc/en/Main/Software
 
 2. Install ESP32 support in Arduino IDE following this guide from the ESP32 developers: https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md
